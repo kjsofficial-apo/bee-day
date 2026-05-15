@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Midnight Museum</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Cinzel:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-glow"></div>
+
+    <!-- Stars -->
+    <canvas id="stars-canvas"></canvas>
+
+    <!-- Moonbeam -->
+    <div id="moonbeam"></div>
+
+    <!-- ═══════════════════════════════════════════
+     FOYER — Museum entrance
+═══════════════════════════════════════════ -->
+    <section id="foyer">
+        <div class="foyer-moon"></div>
+        <p class="museum-eyebrow">A Private Exhibition · March 25</p>
+        <div class="museum-title-wrap">
+            <h1 class="museum-name">
+                The Midnight Museum
+                <span>She Is the Light That Makes It Visible</span>
+            </h1>
+        </div>
+        <p class="foyer-subtitle">
+            Tonight the museum opens only for you.<br>
+            Walk through. The moon will light the way.
+        </p>
+        <p class="foyer-date">Curated with love &nbsp;·&nbsp; One night only</p>
+        <a href="#gallery-i" class="enter-btn">Enter the Gallery</a>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+     GALLERY I — The First Painting
+═══════════════════════════════════════════ -->
+    <div class="floor-strip"></div>
+
+    <section class="room" id="gallery-i">
+        <span class="room-number">Gallery I &nbsp;·&nbsp; The Opening Portrait</span>
+
+        <div class="diptych reveal" style="padding-top:2rem;">
+            <div class="painting-scene">
+                <div class="painting-spotlight"></div>
+                <div class="artwork-frame">
+                    <div class="frame-outer">
+                        <div class="frame-inner">
+                            <!--
+              ╔═══════════════════════════════════════════╗
+              ║  IMAGE 1 — The Opening Portrait           ║
+              ║  Replace src with your photo path:        ║
+              ║  src="photos/portrait.jpg"                ║
+              ╚═══════════════════════════════════════════╝
+            -->
+                            <img class="artwork-img" src="images/Imagen1.JPG" alt="Portrait"
+                                style="background: linear-gradient(160deg,#16130e 0%,#0d0b08 100%);">
+                        </div>
+                    </div>
+                    <div class="artwork-plate">
+                        <span class="plate-title">No. I &nbsp;·&nbsp; The One Who Remembers</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="wall-label reveal">
+                <span class="label-number">001 / Gallery I</span>
+                <h2 class="label-title">She Who<br><em>Holds Everything</em></h2>
+                <p class="label-body">
+                    In a world that rushes past, she stays.<br>
+                    She is the kind of person who files your worries away
+                    in the safest corner of her heart — and brings them back
+                    when you've forgotten you were even carrying them.
+                </p>
+                <p class="label-medium">Oil on memory · Priceless · Not for sale</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="hall"><span class="hall-label">✦</span></div>
+
+    <!-- ═══════════════════════════════════════════
+     GALLERY II — The Listener
+═══════════════════════════════════════════ -->
+    <section class="room">
+        <span class="room-number">Gallery II &nbsp;·&nbsp; Studies in Presence</span>
+
+        <div class="diptych reverse reveal">
+            <div class="painting-scene">
+                <div class="painting-spotlight"></div>
+                <div class="artwork-frame">
+                    <div class="frame-outer">
+                        <div class="frame-inner">
+                            <!--
+              ╔═══════════════════════════════════════════╗
+              ║  IMAGE 2 — Studies in Presence            ║
+              ║  src="photos/her-listening.jpg"           ║
+              ╚═══════════════════════════════════════════╝
+            -->
+                            <img class="artwork-img" src="images/Imagen2.JPG" alt="The Listener"
+                                style="background: linear-gradient(150deg,#0f0d0a 0%,#14110c 100%);">
+                        </div>
+                    </div>
+                    <div class="artwork-plate">
+                        <span class="plate-title">No. II &nbsp;·&nbsp; Full Attention</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="wall-label reveal">
+                <span class="label-number">002 / Gallery II</span>
+                <h2 class="label-title">The Art of<br><em>Truly Listening</em></h2>
+                <p class="label-body">
+                    She doesn't listen to reply. She listens to <em>understand</em>.
+                    To feel the shape of what you mean underneath the words you chose.
+                    She gives you her whole quiet attention — and somehow,
+                    in being heard by her, you understand yourself better too.
+                </p>
+                <p class="label-medium">Charcoal on presence · Singular work</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="hall"><span class="hall-label">✦</span></div>
+
+    <!-- ═══════════════════════════════════════════
+     GALLERY III — Triptych (3 photos)
+═══════════════════════════════════════════ -->
+    <section class="room">
+        <span class="room-number">Gallery III &nbsp;·&nbsp; The Wonder Studies</span>
+
+        <div class="trio reveal">
+            <div class="trio-item">
+                <div class="painting-scene">
+                    <div class="painting-spotlight" style="width:min(220px,80vw);"></div>
+                    <div class="artwork-frame">
+                        <div class="frame-outer">
+                            <div class="frame-inner">
+                                <!--
+                ╔═════════════════════════════════════════╗
+                ║  IMAGE 3 — Left panel of triptych      ║
+                ║  src="photos/wonder-left.jpg"           ║
+                ╚═════════════════════════════════════════╝
+              -->
+                                <img class="artwork-img" src="images/Imagen3.jpg" alt="Wonder I"
+                                    style="background:linear-gradient(155deg,#100e0b 0%,#0c0a07 100%);">
+                            </div>
+                        </div>
+                        <div class="artwork-plate">
+                            <span class="plate-title">The Question</span>
+                        </div>
+                    </div>
+                </div>
+                <p style="margin-top:1.5rem; font-size:1rem; font-style:italic; color:var(--ink-dim); line-height:1.7;">
+                    She wonders out loud.<br>Cracks the world open.
+                </p>
+            </div>
+
+            <div class="trio-item tall">
+                <div class="painting-scene">
+                    <div class="painting-spotlight" style="width:min(240px,80vw);height:450px;"></div>
+                    <div class="artwork-frame">
+                        <div class="frame-outer">
+                            <div class="frame-inner">
+                                <!--
+                ╔═════════════════════════════════════════╗
+                ║  IMAGE 4 — Center panel (tallest)       ║
+                ║  src="photos/wonder-center.jpg"         ║
+                ╚═════════════════════════════════════════╝
+              -->
+                                <img class="artwork-img" src="images/Imagen4.jpg" alt="Wonder II"
+                                    style="background:linear-gradient(165deg,#131009 0%,#0e0c09 100%);">
+                            </div>
+                        </div>
+                        <div class="artwork-plate">
+                            <span class="plate-title">The Wonderer</span>
+                        </div>
+                    </div>
+                </div>
+                <p style="margin-top:1.5rem; font-size:1rem; font-style:italic; color:var(--ink-dim); line-height:1.7;">
+                    Simply extraordinary.
+                </p>
+            </div>
+
+            <div class="trio-item">
+                <div class="painting-scene">
+                    <div class="painting-spotlight" style="width:min(220px,80vw);"></div>
+                    <div class="artwork-frame">
+                        <div class="frame-outer">
+                            <div class="frame-inner">
+                                <!--
+                ╔═════════════════════════════════════════╗
+                ║  IMAGE 5 — Right panel of triptych      ║
+                ║  src="photos/wonder-right.jpg"          ║
+                ╚═════════════════════════════════════════╝
+              -->
+                                <img class="artwork-img" src="images/Imagen5.jpg" alt="Wonder III"
+                                    style="background:linear-gradient(160deg,#0f0d0b 0%,#0b0908 100%);">
+                            </div>
+                        </div>
+                        <div class="artwork-plate">
+                            <span class="plate-title">The Keeper</span>
+                        </div>
+                    </div>
+                </div>
+                <p style="margin-top:1.5rem; font-size:1rem; font-style:italic; color:var(--ink-dim); line-height:1.7;">
+                    A pillar. A cheerer.<br>A gift.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="hall"><span class="hall-label">✦</span></div>
+
+    <!-- ═══════════════════════════════════════════
+     GALLERY IV — The Cheerer
+═══════════════════════════════════════════ -->
+    <section class="room">
+        <span class="room-number">Gallery IV &nbsp;·&nbsp; The Celebration</span>
+
+        <div class="diptych reveal">
+            <div class="painting-scene">
+                <div class="painting-spotlight"></div>
+                <div class="artwork-frame">
+                    <div class="frame-outer">
+                        <div class="frame-inner">
+                            <!--
+              ╔═══════════════════════════════════════════╗
+              ║  IMAGE 6 — The Celebration                ║
+              ║  src="photos/celebration.jpg"             ║
+              ╚═══════════════════════════════════════════╝
+            -->
+                            <img class="artwork-img" src="images/Imagen6.jpg" alt="The Cheerer"
+                                style="background:linear-gradient(145deg,#131008 0%,#0e0c07 100%);">
+                        </div>
+                    </div>
+                    <div class="artwork-plate">
+                        <span class="plate-title">No. VI &nbsp;·&nbsp; She Celebrates Others</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="wall-label reveal">
+                <span class="label-number">006 / Gallery IV</span>
+                <h2 class="label-title">The Rare Art of<br><em>Pure Joy for Others</em></h2>
+                <p class="label-body">
+                    She cheers without jealousy. Without condition.
+                    Her happiness for you is <em>real</em> — warm, whole,
+                    unguarded. She makes you want to become more,
+                    because she already believes you are.
+                </p>
+                <p class="label-medium">Gouache on generosity · Irreplaceable</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="hall"><span class="hall-label">✦</span></div>
+
+    <!-- ═══════════════════════════════════════════
+     POEM ALCOVE
+═══════════════════════════════════════════ -->
+    <section id="poem-room">
+        <div class="reveal">
+            <span class="section-label"
+                style="font-family:Cinzel,serif;font-size:0.72rem;letter-spacing:0.5em;color:var(--gold);opacity:1;display:block;margin-bottom:2.5rem;">
+                ✦ &nbsp; The Poet's Alcove &nbsp; ✦
+            </span>
+            <div class="alcove-frame">
+                <div class="corner tl"></div>
+                <div class="corner tr"></div>
+                <div class="corner bl"></div>
+                <div class="corner br"></div>
+                <p class="poem-eyebrow">Moon Child &nbsp;·&nbsp; A poem for you</p>
+                <div class="poem-text">
+                    <p>She does not shine to be seen —<br>
+                        <strong>she shines because she cannot help it.</strong>
+                    </p>
+                    <p style="margin-top:1.8rem;">In every room, a quiet gravity.<br>
+                        Drawing the lost and the wandering in.</p>
+                    <p style="margin-top:1.8rem;">She asks the question no one thought to ask.<br>
+                        <strong>She stays when the world has moved along.</strong>
+                    </p>
+                    <p style="margin-top:1.8rem;">Simple as silver. Rare as a full tide.<br>
+                        <strong>The kind of person you thank the stars for.</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="floor-strip"></div>
+
+    <!-- ═══════════════════════════════════════════
+     GALLERY V — The Final Portrait
+═══════════════════════════════════════════ -->
+    <section class="room">
+        <span class="room-number">Gallery V &nbsp;·&nbsp; The Masterwork</span>
+
+        <div class="diptych reverse reveal">
+            <div class="painting-scene">
+                <div class="painting-spotlight" style="height:550px;"></div>
+                <div class="artwork-frame">
+                    <div class="frame-outer" style="padding:22px;">
+                        <div class="frame-inner">
+                            <!--
+              ╔═══════════════════════════════════════════╗
+              ║  IMAGE 7 — The Masterwork (final, large)  ║
+              ║  src="photos/masterwork.jpg"              ║
+              ║  This one is shown slightly larger.       ║
+              ╚═══════════════════════════════════════════╝
+            -->
+                            <img class="artwork-img" src="images/Imagen8.jpg" alt="The Masterwork"
+                                style="background:linear-gradient(150deg,#191410 0%,#100d09 100%);" >
+                        </div>
+                    </div>
+                    <div class="artwork-plate">
+                        <span class="plate-title">No. VII &nbsp;·&nbsp; The Masterwork · b. March 25</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="wall-label reveal">
+                <span class="label-number">007 / Gallery V · The Final Room</span>
+                <h2 class="label-title">She Is<br><em>Extraordinary</em></h2>
+                <p class="label-body">
+                    This is the piece the whole museum was built around.
+                    Not because she is loud, or grand, or demands to be seen —
+                    but because once you see her, <em>truly see her</em>,
+                    you realize the room was always brighter with her in it.
+                    <br><br>
+                    She is the moon. The light that makes everything else visible.
+                </p>
+                <p class="label-medium">Medium: Herself, entirely · Dated: March 25 · Priceless</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+     REASONS ROOM
+═══════════════════════════════════════════ -->
+    <div class="floor-strip"></div>
+
+    <section id="reasons-room">
+        <div class="reasons-header reveal">
+            <h2>Things I Love About You</h2>
+            <p>displayed here, for all the world to know</p>
+        </div>
+
+        <div class="plaques-grid">
+            <div class="plaque reveal">
+                <span class="plaque-num">Plaque 01</span>
+                <p class="plaque-text">You remember the small things — the offhand worry, the half-told dream. You hold
+                    them like <em>they deserve to be held.</em></p>
+            </div>
+            <div class="plaque reveal">
+                <span class="plaque-num">Plaque 02</span>
+                <p class="plaque-text">You listen with your whole self. Not waiting to speak. Just <em>present, honest,
+                        there</em> — a gift so rare it should be in a museum.</p>
+            </div>
+            <div class="plaque reveal">
+                <span class="plaque-num">Plaque 03</span>
+                <p class="plaque-text">You wonder out loud. You ask the questions that crack the world open and make
+                    ordinary moments feel <em>worth examining.</em></p>
+            </div>
+            <div class="plaque reveal">
+                <span class="plaque-num">Plaque 04</span>
+                <p class="plaque-text">You cheer genuinely. You celebrate others like their joy is <em>your own joy too.</em> That is a rare and generous spirit.</p>
+            </div>
+            <div class="plaque reveal">
+                <span class="plaque-num">Plaque 05</span>
+                <p class="plaque-text">You are simple in the most extraordinary way — no performance, no pretense. Just
+                    <em>you, entirely and beautifully yourself.</em></p>
+            </div>
+            <div class="plaque reveal">
+                <span class="plaque-num">Plaque 06</span>
+                <p class="plaque-text">You are my pillar. You hold weight without making it heavy. You are <em>the kind
+                        of steady this world desperately needs. Specially me.</em></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+     ROTUNDA — Closing
+═══════════════════════════════════════════ -->
+    <div class="floor-strip"></div>
+
+    <section id="rotunda">
+        <div class="rotunda-moon reveal"></div>
+        <p class="rotunda-quote reveal">
+            "She is the kind of person who makes you believe in gentle things."
+        </p>
+        <p class="rotunda-attr reveal">— written with love, for your birthday</p>
+
+        <div class="gold-divider reveal">
+            <div class="gold-divider-line"></div>
+            <span class="gold-divider-gem">✦</span>
+            <div class="gold-divider-line"></div>
+        </div>
+
+        <p class="birthday-final reveal">
+            Happy Birthday Bee &nbsp;·&nbsp; <strong>March 25</strong> <br> May the moon always light your way.
+        </p>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
